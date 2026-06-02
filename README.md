@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Randolph Carisma 👋
 
-<!--
-**randolph-18/randolph-18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am a First-Year Information Technology student at Davao del Norte State College (DNSC). I am passionate about software development, Java programming, database management, and web development.
 
-Here are some ideas to get you started:
+## Skills
+- Java
+- MySQL
+- HTML
+- CSS
+- Bootstrap
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### Vibjora Event Scheduling System
+A Graph Coloring-Based Event Scheduling System designed to automate event scheduling and avoid conflicts.
+
+### Elections Management System
+A Java Swing application with MySQL database integration for managing elections and voting.
+
+### Hotel Management System
+A reservation and billing management system developed using Java.
+
+## Education
+- Davao del Norte State College (DNSC)
+- Bachelor of Science in Information Technology
+
+## Contact Me
+📧 Email: your-email@example.com
